@@ -14,7 +14,7 @@ downloads it on first start, then refreshes in the background on every start and
 every 24 hours while running. The `refresh_wiki` tool forces an update. If a
 refresh fails, it keeps serving the cached data.
 
-Tested on Windows, Linux and macOS with Python 3.10 and 3.14.
+Tested on Windows, Linux and macOS with Python 3.15.
 
 ## Install
 
